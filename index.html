@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVForum Prototype</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #f8f9fb 0%, #e9eef5 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      overflow-x: hidden;
+    }
+
+    header {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      padding: 1.2rem 2rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #2b2b2b;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 0.4rem;
+      font-size: 1rem;
+      font-weight: 400;
+      color: #555;
+      letter-spacing: 0.5px;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 90%;
+      margin: 3rem auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      animation: floatBg 6s ease-in-out infinite;
+    }
+
+    iframe:hover {
+      transform: scale(1.02);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .figma-btn {
+      margin-top: 20px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 12px;
+      color: #fff;
+      background: rgba(0, 122, 255, 0.8);
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .figma-btn:hover {
+      background: rgba(0, 122, 255, 1);
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0, 122, 255, 0.3);
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding: 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    @keyframes floatBg {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SVForum Figma Prototype</h1>
+    <p>Akhtar Shaikh – Beginner UI/UX Developer {Turning ideas into intuitive interfaces}</p>
+  </header>
+
+  <div class="container">
+    <iframe 
+      src="https://embed.figma.com/proto/JbyhbGumjc7bGkvnZGgSRq/SVForum?node-id=5-38&source=email_invite&starting-point-node-id=4%3A7&embed-host=share" 
+      allowfullscreen>
+    </iframe>
+
+    <!-- Figma Button -->
+    <a class="figma-btn" href="https://www.figma.com/proto/JbyhbGumjc7bGkvnZGgSRq/SVForum" target="_blank">
+      🔗 View in Figma
+    </a>
+  </div>
+
+  <footer>
+    © 2025 SVForum • Designed by Akhtar Shabbir Shaikh
+  </footer>
+</body>
+</html>
